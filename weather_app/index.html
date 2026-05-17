@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Weather App</title>
+</head>
+<body>
+    <div class="card">
+        <div class="search">
+            <input type="text" id="searchInput" placeholder="Enter city name...">
+            <button class="button">Search</button>
+        </div>
+        <div class="weather-info">
+            <h2 class="city">City Name</h2>
+            <p class="temperature">Temperature: --°C</p>
+            <p class="description">Description: --</p>
+            <p class="humidity">Humidity: --%</p>
+            <p class="wind-speed">Wind Speed: -- m/s</p>
+        </div>
+    </div>
+    <script>
+        // const apikey = "";
+        // const apiUrl = "";
+        
+        async function checkweather(city) {
+            const response = await fetch(apiUrl + "q=" + city + "&appid=" + apikey);
+            if(response.status == 404) {
+                document.querySelector(".weather-info").style.display = "block";
+                document.querySelector(".weather-info").innerHTML = "<h2>City Not Found</h2>";
+            }
+            else {
+                document.querySelector(".weather-info").style.display = "block";
+                const data = await response.json();
+                console.log(data);
+                document.querySelector(".city").innerHTML = data.name;
+                document.querySelector(".temperature").innerHTML = "Temperature: " + Math.round(data.main.temp - 273.15) + "°C";
+                document.querySelector(".description").innerHTML = "Description: " + data.weather[0].description;
+                document.querySelector(".humidity").innerHTML = "Humidity: " + data.main.humidity + "%";
+                document.querySelector(".wind-speed").innerHTML = "Wind Speed: " + data.wind.speed + " m/s";
+            }
+        }
+        
+        document.querySelector(".button").addEventListener("click", function() {
+            const city = document.getElementById("searchInput").value;
+            if(city) {
+                checkweather(city);
+            }
+        });
+    </script>
+</body>
+</html>
