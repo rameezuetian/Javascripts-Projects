@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+}
+
+.container{
+    text-align: center;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.result_images{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    column-gap: 7rem;
+}
+
+.user_result img{
+    transform: rotate(90deg);
+}
+
+.cpu_result img{
+    transform: rotate(-90deg) rotateY(180deg);
+}
+
+.result_images  img{
+    width: 100px;
+}
+
+.result_text{
+    margin-top: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.option_image img{
+    width : 80px;
+}
+
+.option_images{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+
+}
+
+.option_image{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    opacity: 0.8;
+    transition: opacity 0.3s ease, transform 0.2s ease;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.option_image:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.option_image.active {
+    opacity: 1;
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.option_image.active p {
+    color: white;
+}
+
+.option_image p{
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+h2 {
+    color: #4CAF50;
+    min-height: 30px;
+}
