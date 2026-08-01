@@ -28,6 +28,15 @@ A simple task management application.
 - CSS3
 - JavaScript (ES6)
 
+## 🎯 Purpose
+
+This repository is created to:
+- Practice JavaScript fundamentals
+- Build small real-world projects
+- Improve problem-solving skills
+- Learn DOM manipulation
+
+
 
 
 ---
