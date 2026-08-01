@@ -1,0 +1,35 @@
+# JavaScript Projects 🚀
+
+A collection of beginner-friendly JavaScript projects built to practice and improve my web development skills.
+
+## 📂 Projects
+
+### 🎮 Rock Paper Scissors
+A simple game where you play against the computer.
+- Random computer choice
+- Score tracking
+- Interactive UI
+
+### 🌦️ Weather App
+A weather application that displays current weather information for any city.
+- Search weather by city
+- Real-time weather data
+- Clean and responsive interface
+
+### ✅ To-Do App
+A simple task management application.
+- Add new tasks
+- Mark tasks as completed
+- Delete tasks
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (ES6)
+
+
+
+---
+
+⭐ If you like this repository, feel free to give it a star!
