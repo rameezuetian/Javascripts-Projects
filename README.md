@@ -36,6 +36,9 @@ This repository is created to:
 - Improve problem-solving skills
 - Learn DOM manipulation
 
+## 🚀 More Projects Coming Soon
+
+I'm continuously adding new JavaScript projects as I learn and explore more concepts.
 
 
 
